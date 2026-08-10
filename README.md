@@ -108,9 +108,9 @@ Ce projet est volontairement simple et modulaire. Il peut être facilement amél
 
 ## Auteur
 
-- [**Programmeur**](https://programmeur-community.vercel.app/)
+- [**Programmeur**](https://programmeur-community.com/)
 
-  Pour tout contact ou besoin de collaboration, cliquez [ici](https://programmeur-community.vercel.app/contact).
+  Pour tout contact ou besoin de collaboration, cliquez [ici](https://programmeur-community.com/contact).
 
 ### Rejoinez-nous
 
