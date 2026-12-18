@@ -29,7 +29,7 @@ Avant de lancer le projet, il vous faut :
 
 ## Installation
 
-1. Cloner le projet.
+1. Cloner le projet :
 
 ```bash
 git clone https://github.com/Programmeur-Community/LeBriefTech
@@ -108,11 +108,10 @@ Ce projet est volontairement simple et modulaire. Il peut être facilement amél
 
 ## Auteur
 
-- [**Programmeur**](https://programmeur-community.com/)
+- [**Programmeur**](https://www.programmeur-community.com/)
 
-  Pour tout contact ou besoin de collaboration, cliquez [ici](https://programmeur-community.com/contact).
+  Pour tout contact ou besoin de collaboration, cliquez [ici](https://www.programmeur-community.com/contact).
 
 ### Rejoinez-nous
 
 - Facebook : [ici](https://web.facebook.com/profile.php?id=61555138603557)
-- Discord : [ici](https://discord.gg/UUbh5zQmX)
